@@ -1,0 +1,13 @@
+{
+  "name": "bioladen-haendler-extractor",
+  "version": "3.4.3",
+  "description": "Extractor with GET-first + robust FORM fallback; auto-scroll; DETAILS and card parsing; prioritized PLZ list.",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.5",
+    "playwright": "^1.47.2"
+  }
+}

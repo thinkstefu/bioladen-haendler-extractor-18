@@ -1,0 +1,8 @@
+{
+  "actorSpecification": 1,
+  "name": "bioladen-haendler-extractor",
+  "title": "Weiling/bioladen* Händler-Extractor (GET + robust form fallback)",
+  "version": "3.4.3",
+  "description": "Erst GET, danach (bei 0 Treffern) Formular ausfüllen & absenden (a/button/role=button). Danach Auto-Scroll, DETAILS+Fallback-Parsing.",
+  "dockerfile": "./Dockerfile"
+}
